@@ -26,7 +26,7 @@ The output is a short, evidence-backed recommendation with specific actions and 
 
 | File | Description |
 |---|---|
-| `Churn_analysis_Peleton_annotated.ipynb` | Full analysis notebook: cleaning, churn definitions, segmentation, engagement analysis, cancellation reasons, statistical validation, regression and survival analysis. Each phase ends with a written summary. |
+| `Churn_analysis_Peleton.ipynb` | Full analysis notebook: cleaning, churn definitions, segmentation, engagement analysis, cancellation reasons, statistical validation, regression and survival analysis. Each phase ends with a written summary. |
 | `Peloton_Churn_Stakeholder_Deck.pptx` | Seven-slide stakeholder deck with charts, built from the notebook findings. |
 | `data/subscriptions.csv` | One row per customer (4,200 rows, 11 columns). |
 | `data/usage.csv` | One row per customer per month (30,685 raw rows, 6 columns). |
@@ -179,7 +179,7 @@ Annual cancellations spike at days 300 to 359. Review renewal journeys and colle
 pip install pandas numpy matplotlib scipy statsmodels lifelines jupyter
 ```
 
-3. Open `Churn_analysis_Peleton_annotated.ipynb` in Jupyter and run all cells from top to bottom. The notebook includes assertions that check row counts and key totals (4,200 customers, 1,768 cancellations, 30,525 usage rows), so any mismatch will stop the run.
+3. Open `Churn_analysis_Peleton.ipynb` in Jupyter and run all cells from top to bottom. The notebook includes assertions that check row counts and key totals (4,200 customers, 1,768 cancellations, 30,525 usage rows), so any mismatch will stop the run.
 
 ---
 
